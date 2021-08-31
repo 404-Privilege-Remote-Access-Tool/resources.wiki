@@ -1,1 +1,1 @@
-Welcome to the resources wiki!
+404: Privilege Remote Access Tool
